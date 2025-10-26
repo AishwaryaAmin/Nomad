@@ -1,0 +1,65 @@
+footer {
+    width: 100%;
+    background-color: #f2f2f2;
+}
+
+.f-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* Centers horizontally */
+    justify-content: center; /* Centers vertically if needed */
+    text-align: center;
+    padding: 1rem 0;
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #ddd;
+}
+
+.f-info-socials {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.f-info-socials i {
+    margin: 0 0.5rem;
+    cursor: pointer;
+}
+
+.f-info-company {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.f-info-links a {
+    margin: 0 0.5rem;
+    text-decoration: none;
+    color: black;
+    font-size: 0.9rem;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+/*
+Styling for the cards
+*/
+.cards{
+    border: none !important;
+    margin-bottom: 2rem;
+
+}
+.card-img-top{
+    border-radius: 1 rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+
+}
+
+.card-body{
+    padding: 0 !important;
+}
+
+.card-text{
+    font-weight: ;
+
+}
